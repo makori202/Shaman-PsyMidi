@@ -115,7 +115,7 @@ void PsyMidiEditor::paint(juce::Graphics& g) {
     g.setFont(12.0f);
     g.drawText(juce::String(si.name) + " tempo " + juce::String(si.bpmLo) + "-" + juce::String(si.bpmHi) + " BPM"
                + (host > 20.0 ? "  |  host " + juce::String(host, 1) + " BPM" : juce::String()) + "  |  seed " + juce::String((int) gp.seed),
-               { 230, 22, 340, 30 }, juce::Justification::centredLeft);
+               juce::Rectangle<int>(230, 22, 340, 30), juce::Justification::centredLeft);
 }
 
 void PsyMidiEditor::resized() {
